@@ -1,0 +1,103 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 1rem;
+    min-height: 100vh;
+    background-image: url(img/pac-fondo2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.titulo {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+#img1 {
+    height: 10rem;
+    width: 20rem;
+    max-width: 100%;
+    object-fit: contain;
+    border-radius: 45px;
+}
+
+.caja1 {
+    background-color: rgba(0, 0, 0, 0.72);
+    width: 30rem;
+    max-width: 100%;
+    height: 30rem;
+    margin: 0 auto;
+    padding: 1rem;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.caja2 {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.texto1 {
+    flex: 1;
+    min-width: 0;
+    padding: 0.6rem 0.8rem;
+    font-size: 1.1rem;
+    color: #111;
+    background-color: #fff;
+    border: 2px solid #ffcc00;
+    border-radius: 6px;
+    outline: none;
+}
+
+.texto1:focus {
+    border-color: #3b82f6;
+}
+
+#btn-enviar {
+    background-color: #1d4ed8;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 0.95rem;
+    padding: 0.65rem 1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#btn-enviar:hover {
+    background-color: #2563eb;
+}
+
+.lista-mensajes {
+    flex: 1;
+    overflow-y: auto;
+    padding: 0.5rem;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.06);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.mensaje {
+    background-color: rgba(255, 255, 255, 0.92);
+    color: #111;
+    padding: 0.5rem 0.75rem;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+.mensaje-autor {
+    font-weight: bold;
+    color: #1d4ed8;
+    margin-right: 0.4rem;
+}

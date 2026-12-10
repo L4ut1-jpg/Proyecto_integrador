@@ -1,0 +1,43 @@
+body{
+    background-image: url(img/pac-fondo3.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+h3{
+    text-align: center;
+    color: white;
+}
+
+.Loguear{
+    background-color: rgba(0, 0, 0, 0.6);
+    width: 30rem;
+    height: 30rem;
+    margin: 0 auto;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.cajita{
+    align-items: center;
+    margin: 0 auto;
+    text-align: centers;
+}
+.cajita2{
+    align-items: center;
+    margin: 0 auto;
+}
+
+button{
+    background-color: blue;
+
+}
+
+p{
+    color: white;
+}
